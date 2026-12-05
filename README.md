@@ -130,6 +130,12 @@ apollo-volume-keys quit
 rm -r ~/Applications/"Apollo Volume Keys.app" ~/.local/bin/apollo-volume-keys
 ```
 
+## Development
+
+`./build.sh` builds into `./build` without touching the installed app. There
+are no tests; see [AGENTS.md](AGENTS.md) for the code layout, how to verify a
+change, and what not to run on a Mac with a live Apollo.
+
 ## Credits
 
 The mixer engine protocol details were learned from
